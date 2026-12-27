@@ -1,0 +1,14 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+preview*.png
+
+# OS files
+.DS_Store
+
+# Keep local source report PDFs out of the public repository
+references/
